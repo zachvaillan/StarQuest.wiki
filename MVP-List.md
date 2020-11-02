@@ -1,6 +1,6 @@
 Square Battles is a Risk-like game using square tiles. You draft your territories in the first round of the game, then you place your armies, then you you take over all the squares! 
 
-### 1. Hosting on Heroku (Oct 12, 2020)
+### 1. Hosting on Heroku (Nov 2, 2020)
 
 ### 2. Create Map (Nov 2, 2020, 1 day) 
 * Build out map of squares
